@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | TASHA – The Home Store</title>
+    <meta name="description" content="Contact TASHA – Get help, customer service, and store support. We're here to assist you.">
+
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css"><link rel="shortcut icon" href="images/ChatGPT Image Nov 28, 2025, 01_03_44 AM.png" type="image/x-icon">
+</head>
+
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+    <a class="navbar-brand" href="index.html">
+        <img src="images/ChatGPT Image Nov 28, 2025, 01_03_44 AM.png" height="100px" width="100px" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="support.html">Support</a></li>
+            <li class="nav-item"><a class="nav-link" href="stores.html">Store Locator</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            <li class="nav-item">
+                <a class="nav-link" href="cart.html">
+                    <i class="bi bi-cart"></i> Cart <span id="cart-count" class="badge bg-warning text-dark">0</span>
+                </a>
+            </li>
+        </ul>
+        <form class="d-flex ms-3" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search products...">
+            <button class="btn btn-outline-light" type="submit"><i class="bi bi-search"></i></button>
+        </form>
+    </div>
+</div>
+</nav>
+
+
+<div class="page-header">
+    <div class="container">
+        <h1 data-testid="text-page-title">Contact Us</h1>
+        <p class="lead" data-testid="text-page-subtitle">
+            Get in touch with our support team for assistance and inquiries.
+        </p>
+    </div>
+</div>
+
+
+<section class="py-5">
+    <div class="container">
+
+        
+        <div class="row g-4 mb-5">
+
+            <div class="col-md-4">
+                <div class="support-card text-center" data-testid="card-phone">
+                    <div class="support-icon">
+                        <i class="bi bi-telephone-fill"></i>
+                    </div>
+                    <h4 data-testid="text-contact-phone-title">Phone Support</h4>
+                    <p data-testid="text-contact-phone-desc">Mon–Fri, 9 AM - 6 PM</p>
+                    <p class="fw-bold" data-testid="text-contact-phone-number">1-800-TASHA-01</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="support-card text-center" data-testid="card-email">
+                    <div class="support-icon">
+                        <i class="bi bi-envelope-fill"></i>
+                    </div>
+                    <h4 data-testid="text-contact-email-title">Email Us</h4>
+                    <p data-testid="text-contact-email-desc">We respond within 24 hours</p>
+                    <p class="fw-bold" data-testid="text-contact-email-address">support@tashahomestore.com</p>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="support-card text-center" data-testid="card-location">
+                    <div class="support-icon">
+                        <i class="bi bi-geo-alt-fill"></i>
+                    </div>
+                    <h4 data-testid="text-contact-location-title">Our Office</h4>
+                    <p data-testid="text-contact-location-desc">Visit our head office anytime</p>
+                    <p class="fw-bold" data-testid="text-contact-location-address">
+                        TASHA Headquarters, Karachi, Pakistan
+                    </p>
+                </div>
+            </div>
+
+        </div>
+
+        
+        <div class="card mb-5">
+            <div class="card-body">
+                <h2 class="mb-4" data-testid="text-contact-form-title">Send Us a Message</h2>
+
+                <form data-testid="form-contact">
+
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label" data-testid="label-contact-name">Full Name</label>
+                            <input type="text" class="form-control" required data-testid="input-contact-name">
+                        </div>
+
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label" data-testid="label-contact-email">Email</label>
+                            <input type="email" class="form-control" required data-testid="input-contact-email">
+                        </div>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" data-testid="label-contact-subject">Subject</label>
+                        <input type="text" class="form-control" required data-testid="input-contact-subject">
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label" data-testid="label-contact-message">Message</label>
+                        <textarea class="form-control" rows="5" required data-testid="textarea-contact-message"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" data-testid="button-submit-contact">
+                        Send Message
+                    </button>
+
+                </form>
+            </div>
+        </div>
+
+        
+        <div class="mb-5">
+            <h2 class="mb-4" data-testid="text-map-title">Find Us on the Map</h2>
+            <div class="ratio ratio-16x9">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3621.918936048109!2d67.03023007527879!3d24.812020577960233!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3eb33df2ce274235%3A0xe17fc54a7dd3a1bb!2sKarachi%20Pakistan!5e0!3m2!1sen!2s!4v1700000000000"
+                    width="600" height="450" style="border:0;" allowfullscreen="">
+                </iframe>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+
+            <div class="col-md-4 mb-4">
+                <h5>TASHA – The Home Store</h5>
+                <p>Your trusted partner for premium kitchen appliances and home essentials.</p>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="support.html">Support</a></li>
+                    <li><a href="stores.html">Store Locator</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-4 mb-4">
+                <h5>Contact Us</h5>
+                <p><i class="bi bi-envelope"></i> info@tashahomestore.com</p>
+                <p><i class="bi bi-telephone"></i> 1-800-TASHA-01</p>
+
+                <div class="social-links">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="text-center pt-3 border-top">
+            <p>&copy; 2025 TASHA – The Home Store. All rights reserved.</p>
+        </div>
+
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>

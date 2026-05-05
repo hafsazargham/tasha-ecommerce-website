@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Categories | TASHA – The Home Store</title>
+    <meta name="description" content="Browse TASHA's complete range of kitchen appliances, cookware, and home essentials across all categories.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="script.js">
+    <link rel="shortcut icon" href="images/ChatGPT Image Nov 28, 2025, 01_03_44 AM.png" type="image/x-icon">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+    <a class="navbar-brand" href="index.html">
+        <img src="images/ChatGPT Image Nov 28, 2025, 01_03_44 AM.png" height="100px" width="100px" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="support.html">Support</a></li>
+            <li class="nav-item"><a class="nav-link" href="stores.html">Store Locator</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            <li class="nav-item">
+                <a class="nav-link" href="cart.html">
+                    <i class="bi bi-cart"></i> Cart <span id="cart-count" class="badge bg-warning text-dark">0</span>
+                </a>
+            </li>
+        </ul>
+        <form class="d-flex ms-3" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search products...">
+            <button class="btn btn-outline-light" type="submit"><i class="bi bi-search"></i></button>
+        </form>
+    </div>
+</div>
+</nav>
+
+    <div class="page-header">
+        <div class="container">
+            <h1 data-testid="text-page-title">Product Categories</h1>
+            <p class="lead" data-testid="text-page-subtitle">Explore our complete range of premium kitchen and home products</p>
+        </div>
+    </div>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card" data-testid="card-category-cookware">
+                        <img src="images/cookwareset.png" alt="Cookware" data-testid="img-category-cookware"  class="category-card" >
+                        <div class="category-overlay">
+                            <div class="category-content">
+                                <i class="bi bi-basket category-icon"></i>
+                                <h3 data-testid="text-category-cookware">Cookware</h3>
+                                <p data-testid="text-category-cookware-desc">Premium pots, pans, and cooking essentials</p>
+                                <a href="cookware.html" class="btn btn-light" data-testid="button-view-cookware">View Products</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card" data-testid="card-category-refrigeration">
+                        <img src="images/refrigeration.png" alt="Refrigeration" data-testid="img-category-refrigeration" >
+                        <div class="category-overlay">
+                            <div class="category-content">
+                                <i class="bi bi-snow category-icon"></i>
+                                <h3 data-testid="text-category-refrigeration">Refrigeration</h3>
+                                <p data-testid="text-category-refrigeration-desc">Freezers and refrigerators for every need</p>
+                                <a href="refrigeration.html" class="btn btn-light" data-testid="button-view-refrigeration">View Products</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card" data-testid="card-category-appliances">
+                        <img src="images/appliances.png" alt="Appliances" data-testid="img-category-appliances" >
+                        <div class="category-overlay">
+                            <div class="category-content">
+                                <i class="bi bi-lightning category-icon"></i>
+                                <h3 data-testid="text-category-appliances">Appliances</h3>
+                                <p data-testid="text-category-appliances-desc">Modern kitchen electrical appliances</p>
+                                <a href="appliances.html" class="btn btn-light" data-testid="button-view-appliances">View Products</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card" data-testid="card-category-food-storage">
+                        <img src="images/foodstorage.png" alt="Food Storage" data-testid="img-category-food-storage">
+                        <div class="category-overlay">
+                            <div class="category-content">
+                                <i class="bi bi-box-seam category-icon"></i>
+                                <h3 data-testid="text-category-food-storage">Food Storage</h3>
+                                <p data-testid="text-category-food-storage-desc">Keep your food fresh and organized</p>
+                                <a href="food-storage.html" class="btn btn-light" data-testid="button-view-food-storage">View Products</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card" data-testid="card-category-knives">
+                        <img src="images/kniveset.png" alt="Knives & Tools" data-testid="img-category-knives"  >
+                        <div class="category-overlay">
+                            <div class="category-content">
+                                <i class="bi bi-scissors category-icon"></i>
+                                <h3 data-testid="text-category-knives">Knives & Tools</h3>
+                                <p data-testid="text-category-knives-desc">Professional cutting and prep tools</p>
+                                <a href="knives-tools.html" class="btn btn-light" data-testid="button-view-knives">View Products</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card" data-testid="card-category-laundry">
+                        <img src="images/laundryy.png" alt="Laundry" data-testid="img-category-laundry" >
+                        <div class="category-overlay">
+                            <div class="category-content">
+                                <i class="bi bi-droplet category-icon"></i>
+                                <h3 data-testid="text-category-laundry">Laundry</h3>
+                                <p data-testid="text-category-laundry-desc">Washing and laundry care solutions</p>
+                                <a href="laundry.html" class="btn btn-light" data-testid="button-view-laundry">View Products</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-4">
+                    <div class="category-card" data-testid="card-category-accessories">
+                        <img src="images/accessories.png" alt="Accessories" data-testid="img-category-accessories" >
+                        <div class="category-overlay">
+                            <div class="category-content">
+                                <i class="bi bi-star category-icon"></i>
+                                <h3 data-testid="text-category-accessories">Accessories</h3>
+                                <p data-testid="text-category-accessories-desc">Kitchen accessories and gadgets</p>
+                                <a href="accessories.html" class="btn btn-light" data-testid="button-view-accessories">View Products</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 data-testid="text-footer-brand">TASHA – The Home Store</h5>
+                    <p data-testid="text-footer-desc">Your trusted partner for premium kitchen appliances and home essentials.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 data-testid="text-footer-quick-links">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" data-testid="link-footer-home">Home</a></li>
+                        <li><a href="categories.html" data-testid="link-footer-categories">Categories</a></li>
+                        <li><a href="support.html" data-testid="link-footer-support">Support</a></li>
+                        <li><a href="stores.html" data-testid="link-footer-stores">Store Locator</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 data-testid="text-footer-contact">Contact Us</h5>
+                    <p data-testid="text-footer-email"><i class="bi bi-envelope"></i> info@tashahomestore.com</p>
+                    <p data-testid="text-footer-phone"><i class="bi bi-telephone"></i> 1-800-TASHA-01</p>
+                    <div class="social-links">
+                        <a href="#" data-testid="link-facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" data-testid="link-instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" data-testid="link-twitter"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pt-3 border-top">
+                <p data-testid="text-copyright">&copy; 2025 TASHA – The Home Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

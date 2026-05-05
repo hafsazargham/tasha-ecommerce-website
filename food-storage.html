@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Food Storage | TASHA – The Home Store</title>
+    <meta name="description" content="Browse TASHA's food storage solutions including flasks, containers, and vacuum bottles.">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="style.css"><link rel="shortcut icon" href="images/ChatGPT Image Nov 28, 2025, 01_03_44 AM.png" type="image/x-icon">
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+    <a class="navbar-brand" href="index.html">
+        <img src="images/ChatGPT Image Nov 28, 2025, 01_03_44 AM.png" height="100px" width="100px" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="support.html">Support</a></li>
+            <li class="nav-item"><a class="nav-link" href="stores.html">Store Locator</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            <li class="nav-item">
+                <a class="nav-link" href="cart.html">
+                    <i class="bi bi-cart"></i> Cart <span id="cart-count" class="badge bg-warning text-dark">0</span>
+                </a>
+            </li>
+        </ul>
+        <form class="d-flex ms-3" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search products...">
+            <button class="btn btn-outline-light" type="submit"><i class="bi bi-search"></i></button>
+        </form>
+    </div>
+</div>
+</nav>
+
+<div class="page-header">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item"><a href="categories.html">Categories</a></li>
+                <li class="breadcrumb-item active">Food Storage</li>
+            </ol>
+        </nav>
+        <h1>Food Storage</h1>
+        <p class="lead">Keep your food fresh and organized with our storage solutions</p>
+    </div>
+</div>
+
+<section class="py-5">
+    <div class="container">
+        <div class="row g-4">
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card">
+                      <a href="flasks-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+                    <img src="images/flask.png" class="card-img-top" alt="Flasks">
+                    <div class="card-body">
+                        <h5 class="card-title">Flasks</h5>
+                        <p class="card-text text-muted">Insulated flasks for hot and cold beverages</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">Rs.1,000</span>
+                            </a>
+                            <button class="btn btn-primary" onclick="addToCart({id:'flask-01', name:'Flasks', price:10000, image:'images/flask.png'})">
+                                <i class="bi bi-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card">
+                      <a href="spicejars-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+                    <img src="images/spicejars.png" class="card-img-top" alt="Spice Jars">
+                    <div class="card-body">
+                        <h5 class="card-title">Spice Jars</h5>
+                        <p class="card-text text-muted">Organize your spices with airtight jars</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">Rs.3,000</span>
+                            </a>
+                            <button class="btn btn-primary" onclick="addToCart({id:'spicejars-01', name:'Spice Jars', price:10000, image:'images/spicejars.png'})">
+                                <i class="bi bi-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card">
+                      <a href="Vacuum-Storage-Bags-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+                    <img src="images/Vacuum Storage Bags.png" class="card-img-top" alt="Storage Bags">
+                    <div class="card-body">
+                        <h5 class="card-title">Storage Bags</h5>
+                        <p class="card-text text-muted">Reusable silicone and vacuum storage bags</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">Rs.4,000</span>
+                            </a>
+                            <button class="btn btn-primary" onclick="addToCart({id:'storagebags-01', name:'Storage Bags', price:10000, image:'images/Vacuum Storage Bags.png'})">
+                                <i class="bi bi-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="col-md-6 col-lg-4">
+                <div class="card product-card">
+                      <a href="lunchbox-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+                    <img src="images/lunch box.png" class="card-img-top" alt="Lunch Box">
+                    <div class="card-body">
+                        <h5 class="card-title">Lunch Box</h5>
+                        <p class="card-text text-muted">Leak-proof insulated lunch containers</p>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="product-price">Rs.5,000</span>
+                            </a>
+                            <button class="btn btn-primary" onclick="addToCart({id:'lunchbox-01', name:'Lunch Box', price:10000, image:'images/lunch box.png'})">
+                                <i class="bi bi-cart-plus"></i> Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<footer class="footer">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-4 mb-4">
+                <h5>TASHA – The Home Store</h5>
+                <p>Your trusted partner for premium kitchen appliances and home essentials.</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>Quick Links</h5>
+                <ul class="list-unstyled">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="support.html">Support</a></li>
+                    <li><a href="stores.html">Store Locator</a></li>
+                </ul>
+            </div>
+            <div class="col-md-4 mb-4">
+                <h5>Contact Us</h5>
+                <p><i class="bi bi-envelope"></i> info@tashahomestore.com</p>
+                <p><i class="bi bi-telephone"></i> 1-800-TASHA-01</p>
+                <div class="social-links">
+                    <a href="#"><i class="bi bi-facebook"></i></a>
+                    <a href="#"><i class="bi bi-instagram"></i></a>
+                    <a href="#"><i class="bi bi-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center pt-3 border-top">
+            <p>&copy; 2025 TASHA – The Home Store. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/js/script.js"></script>
+<script src="addtocart.js"></script>
+</body>
+</html>

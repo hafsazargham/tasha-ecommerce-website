@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TASHA – The Home Store | Premium Kitchen Appliances</title>
+<meta name="description" content="Discover TASHA's premium collection of kitchen appliances, cookware, and home essentials. Shop quality products for your modern kitchen.">
+
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="style.css">
+<link rel="shortcut icon" href="images/ChatGPT Image Nov 28, 2025, 01_03_44 AM.png" type="image/x-icon">
+</head>
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+<div class="container">
+    <a class="navbar-brand" href="index.html">
+        <img src="images/ChatGPT Image Nov 28, 2025, 01_03_44 AM.png" height="100px" width="100px" alt="">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="categories.html">Categories</a></li>
+            <li class="nav-item"><a class="nav-link" href="support.html">Support</a></li>
+            <li class="nav-item"><a class="nav-link" href="stores.html">Store Locator</a></li>
+            <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+            <li class="nav-item">
+                <a class="nav-link" href="cart.html">
+                    <i class="bi bi-cart"></i> Cart <span id="cart-count" class="badge bg-warning text-dark">0</span>
+                </a>
+            </li>
+        </ul>
+        <form class="d-flex ms-3" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search products...">
+            <button class="btn btn-outline-light" type="submit"><i class="bi bi-search"></i></button>
+        </form>
+    </div>
+</div>
+</nav>
+
+
+<div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+<div class="carousel-indicators">
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+</div>
+<div class="carousel-inner">
+    <div class="carousel-item active">
+        <div class="carousel-image" style="background-image: url('images/carousal1.png');">
+            <div class="carousel-overlay"></div>
+        </div>
+        <div class="carousel-caption">
+            <h1 class="display-4">Premium Kitchen Appliances</h1>
+            <p class="lead">Elevate your cooking experience with TASHA</p>
+            <a href="categories.html" class="btn btn-light btn-lg">Shop Now</a>
+        </div>
+    </div>
+    <div class="carousel-item">
+        <div class="carousel-image" style="background-image: url('images/cookwareset.png');">
+            <div class="carousel-overlay"></div>
+        </div>
+        <div class="carousel-caption">
+            <h1 class="display-4">Quality Cookware</h1>
+            <p class="lead">Professional-grade products for every kitchen</p>
+            <a href="cookware.html" class="btn btn-light btn-lg">Explore Cookware</a>
+        </div>
+    </div>
+    <div class="carousel-item">
+        <div class="carousel-image" style="background-image: url('images/carousal3.png');">
+            <div class="carousel-overlay"></div>
+        </div>
+        <div class="carousel-caption">
+            <h1 class="display-4">Modern Home Solutions</h1>
+            <p class="lead">Innovative appliances for modern living</p>
+            <a href="appliances.html" class="btn btn-light btn-lg">View Appliances</a>
+        </div>
+    </div>
+</div>
+<button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+</button>
+<button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+</button>
+</div>
+
+
+<section class="py-5 bg-light">
+<div class="container">
+<h2 class="text-center mb-5">Featured Products</h2>
+<div class="row g-4">
+
+
+<div class="col-md-4">
+    <div class="card product-card">
+         <a href="cookingsets-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+        <img src="images/cookingset.png" class="card-img-top" alt="Premium Cookware Set">
+        <div class="card-body">
+            <h5 class="card-title">Premium Cookware Set</h5>
+            <p class="card-text text-muted">10-piece professional cookware collection</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rs.10'000</span>
+                </a>
+                <button class="btn btn-primary add-to-cart"
+                        onclick="addToCart({ 
+                            id: 1, 
+                            name: 'Premium Cookware Set', 
+                            price: 10000, 
+                            image: 'images/cookingset.png', 
+                            description: '10-piece professional cookware collection' 
+                        })">
+                    <i class="bi bi-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="col-md-4">
+    <div class="card product-card">
+         <a href="electrickettle-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+        <img src="images/electric kettle.png" class="card-img-top" alt="Electric Kettle">
+        <div class="card-body">
+            <h5 class="card-title">Electric Kettle</h5>
+            <p class="card-text text-muted">Fast boiling with temperature control</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rs.10'000</span>
+            </a>
+                <button class="btn btn-primary add-to-cart"
+                        onclick="addToCart({ 
+                            id: 2, 
+                            name: 'Electric Kettle', 
+                            price: 10000, 
+                            image: 'images/electric kettle.png', 
+                            description: 'Fast boiling with temperature control' 
+                        })">
+                    <i class="bi bi-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="col-md-4">
+    <div class="card product-card">
+        <a href="Foodprocessor-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+        <img src="images/Foodprocessor.png" class="card-img-top" alt="Food Processor">
+        <div class="card-body">
+            <h5 class="card-title">Food Processor</h5>
+            <p class="card-text text-muted">Multi-function kitchen helper</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rs.10'000</span>
+            </a>
+                <button class="btn btn-primary add-to-cart"
+                        onclick="addToCart({ 
+                            id: 3, 
+                            name: 'Food Processor', 
+                            price: 10000, 
+                            image: 'images/Foodprocessor.png', 
+                            description: 'Multi-function kitchen helper' 
+                        })">
+                    <i class="bi bi-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="py-5">
+<div class="container">
+<h2 class="text-center mb-5">New Arrivals</h2>
+<div class="row g-4">
+
+
+<div class="col-md-3">
+    <div class="card product-card">
+        <a href="airfryer-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+        <div class="badge-new">NEW</div>
+        <img src="images/airfryer.png" class="card-img-top" alt="Air Fryer">
+        <div class="card-body">
+            <h5 class="card-title">Air Fryer</h5>
+            <p class="card-text text-muted">Healthy cooking made easy</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rs.1000</span>
+            </a>
+                <button class="btn btn-primary add-to-cart"
+                        onclick="addToCart({ 
+                            id: 4, 
+                            name: 'Air Fryer', 
+                            price: 10000, 
+                            image: 'images/airfryer.png', 
+                            description: 'Healthy cooking made easy' 
+                        })">
+                    <i class="bi bi-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="col-md-3">
+    <div class="card product-card">
+        <a href="Vacuum-Storage-Bags-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+        <div class="badge-new">NEW</div>
+        <img src="images/Vacuum Storage Bags.png" class="card-img-top" alt="Vacuum Storage Bags">
+        <div class="card-body">
+            <h5 class="card-title">Vacuum Storage Bags</h5>
+            <p class="card-text text-muted">Space-saving storage solution</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rs.15,000</span>
+                </a>
+                <button class="btn btn-primary add-to-cart"
+                        onclick="addToCart({ 
+                            id: 5, 
+                            name: 'Vacuum Storage Bags', 
+                            price: 10000, 
+                            image: 'images/Vacuum Storage Bags.png', 
+                            description: 'Space-saving storage solution' 
+                        })">
+                    <i class="bi bi-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="col-md-3">                                                                         
+    <div class="card product-card">
+        <a href="coffee-maker-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+        <div class="badge-new">NEW</div>
+        <img src="images/coffee maker.png" class="card-img-top" alt="Coffee Maker">       
+        <div class="card-body">
+            <h5 class="card-title">Coffee Maker</h5>
+            <p class="card-text text-muted">Barista-quality coffee at home</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rs.17,000</span>
+                </a>
+                <button class="btn btn-primary add-to-cart"
+                        onclick="addToCart({ 
+                            id: 6, 
+                            name: 'Coffee Maker', 
+                            price: 10000, 
+                            image: 'images/coffee maker.png', 
+                            description: 'Barista-quality coffee at home' 
+                        })">
+                    <i class="bi bi-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div class="col-md-3">
+    <div class="card product-card">
+        <a href="knifeset-details.html" class="product-link" style="text-decoration:none; color:inherit;">
+        <div class="badge-new">NEW</div>
+        <img src="images/knifeset.png" class="card-img-top" alt="Knife Set">
+        <div class="card-body">
+            <h5 class="card-title">Professional Knife Set</h5>
+            <p class="card-text text-muted">Chef-quality precision cutting</p>
+            <div class="d-flex justify-content-between align-items-center">
+                <span class="product-price">Rs.18,000</span>
+            </a>
+                <button class="btn btn-primary add-to-cart"
+                        onclick="addToCart({ 
+                            id: 7, 
+                            name: 'Professional Knife Set', 
+                            price: 10000, 
+                            image: 'images/knifeset.png', 
+                            description: 'Chef-quality precision cutting' 
+                        })">
+                    <i class="bi bi-cart-plus"></i> Add to Cart
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+</div>
+</div>
+</section>
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 data-testid="text-footer-brand">TASHA – The Home Store</h5>
+                    <p data-testid="text-footer-desc">Your trusted partner for premium kitchen appliances and home essentials.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 data-testid="text-footer-quick-links">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" data-testid="link-footer-home">Home</a></li>
+                        <li><a href="categories.html" data-testid="link-footer-categories">Categories</a></li>
+                        <li><a href="support.html" data-testid="link-footer-support">Support</a></li>
+                        <li><a href="stores.html" data-testid="link-footer-stores">Store Locator</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 data-testid="text-footer-contact">Contact Us</h5>
+                    <p data-testid="text-footer-email"><i class="bi bi-envelope"></i> info@tashahomestore.com</p>
+                    <p data-testid="text-footer-phone"><i class="bi bi-telephone"></i> 1-800-TASHA-01</p>
+                    <div class="social-links">
+                        <a href="#" data-testid="link-facebook"><i class="bi bi-facebook"></i></a>
+                        <a href="#" data-testid="link-instagram"><i class="bi bi-instagram"></i></a>
+                        <a href="#" data-testid="link-twitter"><i class="bi bi-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="text-center pt-3 border-top">
+                <p data-testid="text-copyright">&copy; 2025 TASHA – The Home Store. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="addtocart.js"></script>
+</body>
+</html>
